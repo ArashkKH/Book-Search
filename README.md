@@ -4,7 +4,7 @@ A Next.js book discovery app that searches Open Library, shows book details, and
 
 ## Live Review
 
-- Live URL: `TODO: add deployed link here`
+- Live URL: `[https://book-search-ten-tau.vercel.app/](https://book-search-ten-tau.vercel.app/)`
 
 ## Features
 
